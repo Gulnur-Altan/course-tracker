@@ -1,0 +1,98 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.app-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #1976d2;
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Tabs */
+.tabs {
+    margin-top: 30px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Dialog inputs */
+.dialog-input {
+    margin-bottom: 15px;
+}
+
+/* Course cards */
+.course-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.course-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-3px);
+}
+
+.course-card h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #1976d2;
+}
+
+.course-card p {
+    margin: 5px 0 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Loader */
+.loader-area {
+    margin-top: 30px;
+    color: #666;
+}
+
+/* Notification animation */
+.notification-wrapper {
+    position: fixed;
+    top: 20px;
+    right: -400px;
+    z-index: 9999;
+    transition: right 0.5s ease;
+}
+
+.notification-wrapper.show {
+    right: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .course-cards {
+        grid-template-columns: 1fr;
+    }
+}
